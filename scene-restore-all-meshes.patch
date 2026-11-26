@@ -1,0 +1,20 @@
+diff --git a/EthernalEngine/EthernalEngine/Source/Scene/Scene.cpp b/EthernalEngine/EthernalEngine/Source/Scene/Scene.cpp
+index 87fc910..68f4af0 100644
+--- a/EthernalEngine/EthernalEngine/Source/Scene/Scene.cpp
++++ b/EthernalEngine/EthernalEngine/Source/Scene/Scene.cpp
+@@ -332,6 +332,15 @@ namespace EthernalEngine
+ 					case DefaultMeshType::Cube:
+ 						newGameObject->SetMesh(cubeMesh);
+ 						break;
++					case DefaultMeshType::Sphere:
++						newGameObject->SetMesh(sphereMesh);
++						break;
++					case DefaultMeshType::Cylinder:
++						newGameObject->SetMesh(cylinderMesh);
++						break;
++					case DefaultMeshType::Plane:
++						newGameObject->SetMesh(planeMesh);
++						break;
+ 					default:
+ 						break;
+ 					}

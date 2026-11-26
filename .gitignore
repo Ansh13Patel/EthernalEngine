@@ -116,6 +116,7 @@ desktop.ini
 
 # Ignore the entire CMake build output folder
 /build/
+EthernalEngine/EthernalEngine/build/
 
 # Ignore local CMake configuration files if generated in root
 CMakeFiles/
